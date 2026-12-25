@@ -205,7 +205,7 @@ Exploring engineering fundamentals, material behavior, and emerging aerospace te
   <tr>
     <td width="35%" align="center">
       <a href="https://github.com/Anoopms21/Certifications">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Certifications/main/Face photo.png" width="450" alt="Engineering Certifications">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Certifications/main/Certifications Face Photo.png" width="450" alt="Engineering Certifications">
       </a>
     </td>
     <td width="65%" valign="middle">
