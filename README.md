@@ -149,19 +149,23 @@ Selected industry-sponsored and academic engineering projects covering mechanica
       <br><br>
       <sub>SolidWorks · Reverse Engineering · DFM/DFA · Cost Optimization</sub>
     </td>
-    <td width="50%" align="center" valign="top">
-      <img src="hexacopter.png" width="350" alt="Semi-Autonomous Multipurpose Hexacopter">
-      <br><br>
-      <b>Semi-Autonomous Multipurpose Hexacopter</b>
-      <br><br>
-      <b>Undergraduate Engineering Project | Acharya Institute of Technology</b>
-      <br><br>
-      Designed and fabricated a six-rotor UAV for agricultural spraying, aerial imaging, and package delivery, incorporating CAD modeling, structural analysis, and flight controller integration.
-      <br><br>
-      <b>8-minute reported flight time | 2 L tank capacity</b>
-      <br><br>
-      <sub>SolidWorks · ANSYS · Pixhawk · Mission Planner · UAV Prototyping</sub>
-    </td>
+   <td width="50%" align="center" valign="top">
+  <a href="https://github.com/Anoopms21/Semi-autonomous-hexacopter-for-multipurpose-application-">
+    <img src="https://github.com/Anoopms21/Semi-autonomous-hexacopter-for-multipurpose-application/blob/425c3dc6e2f41d05602e5213dfb41b6031eedf43/hexacopter.png" width="350" alt="Semi-Autonomous Multipurpose Hexacopter">
+  </a>
+  <br><br>
+  <a href="https://github.com/Anoopms21/Semi-autonomous-hexacopter-for-multipurpose-application-">
+    <b>Semi-Autonomous Multipurpose Hexacopter</b>
+  </a>
+  <br><br>
+  <b>Undergraduate Engineering Project | Acharya Institute of Technology</b>
+  <br><br>
+  Designed and fabricated a six-rotor UAV for agricultural spraying, aerial imaging, and package delivery, incorporating CAD modeling, structural analysis, and flight controller integration.
+  <br><br>
+  <b>8-minute reported flight time | 2 L tank capacity</b>
+  <br><br>
+  <sub>SolidWorks · ANSYS · Pixhawk · Mission Planner · UAV Prototyping</sub>
+</td>
   </tr>
 </table>
 
