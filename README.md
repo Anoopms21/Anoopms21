@@ -220,28 +220,88 @@ Engineering products, prototypes, and experimental projects developed independen
 
 ---
 
+
+
 ## Certifications & Professional Development
 
 <table>
   <tr>
-    <td width="35%" align="center" valign="middle">
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/Certifications">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Certifications/main/Certifications%20Face%20Photo.png" width="450" alt="Engineering Certifications">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Certifications/main/CSWP.png" width="350" alt="CSWP Certificate">
+      </a>
+      <br><br>
+      <a href="https://github.com/Anoopms21/Certifications">
+        <b>Certified SOLIDWORKS Professional (CSWP)</b>
+      </a>
+      <br><br>
+      <b>Mechanical Design | Dassault Systèmes</b>
+      <br><br>
+      Professional certification demonstrating proficiency in advanced parametric modeling, complex part design, assembly modeling, and design modifications.
+      <br><br>
+      <sub>Parametric Modeling · Mechanical Design · Assembly Design</sub>
+      <br><br>
+      <a href="https://github.com/Anoopms21/Certifications">
+        View Certification & Details →
       </a>
     </td>
-    <td width="65%" valign="middle">
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/Certifications">
-        <b>Technical Certifications & Internship Training</b>
+        <img src="https://raw.githubusercontent.com/Anoopms21/Certifications/main/CSWA-AM.png" width="350" alt="CSWA Additive Manufacturing Certificate">
       </a>
       <br><br>
-      A collection of professional certifications, technical workshops, and internship training completed throughout my engineering journey.
+      <a href="https://github.com/Anoopms21/Certifications">
+        <b>Certified SOLIDWORKS Associate (CSWA-AM)</b>
+      </a>
+      <br><br>
+      <b>Additive Manufacturing | Dassault Systèmes</b>
+      <br><br>
+      Certification covering additive manufacturing processes, 3D printing technologies, material selection, and design considerations for additive manufacturing.
+      <br><br>
+      <sub>3D Printing · DfAM · Material Selection · Rapid Prototyping</sub>
       <br><br>
       <a href="https://github.com/Anoopms21/Certifications">
-        View Certifications →
+        View Certification & Details →
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <img src="https://img.shields.io/badge/SOLIDWORKS_SIMULATION-IN_PROGRESS-E6A700?style=for-the-badge" alt="SOLIDWORKS Simulation Certification in Progress">
+      <br><br>
+      <b>SOLIDWORKS Simulation</b>
+      <br><br>
+      🚧 <b>Currently Working On</b>
+      <br><br>
+      Pursuing SOLIDWORKS Simulation certification to further strengthen my capabilities in finite element analysis, structural mechanics, and simulation-driven design validation.
+      <br><br>
+      <sub>FEA · Structural Analysis · Meshing · Design Validation</sub>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Anoopms21/Certifications">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Certifications/main/Certifications%20Face%20Photo.png" width="350" alt="Other Engineering Certifications">
+      </a>
+      <br><br>
+      <a href="https://github.com/Anoopms21/Certifications">
+        <b>Other Certifications & Technical Training</b>
+      </a>
+      <br><br>
+      <b>Professional Development & Continuous Learning</b>
+      <br><br>
+      A collection of additional professional certifications, technical workshops, programming courses, and internship training completed throughout my engineering journey.
+      <br><br>
+      <sub>CAD · Aerospace · Programming · Manufacturing</sub>
+      <br><br>
+      <a href="https://github.com/Anoopms21/Certifications">
+        Explore All Certifications →
       </a>
     </td>
   </tr>
 </table>
+
+---
+
+
 
 ---
 
