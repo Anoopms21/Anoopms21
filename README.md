@@ -1,10 +1,13 @@
+
+<a name="top"></a>
+
 # Hi, I'm Anoop 👋
 
-### Mechanical Engineer | Mechanical Design | Simulation | Product Development
+### Mechanical Engineer | Mechanical Design | Product Development | Simulation | Testing
 
 Mechanical Engineer with a Master's degree in Mechanical Engineering from the University of Colorado Boulder and a background in Aeronautical Engineering.
 
-I enjoy solving engineering challenges through mechanical design, computational analysis, prototyping, and hands-on product development. My interests span aerospace, automotive engineering, aerodynamics, and high-performance vehicle systems.
+I focus on designing, analyzing, and developing practical engineering solutions through CAD, simulation, prototyping, and testing. My interests include automotive engineering, aerospace, aerodynamics, and motorsport.
 
 **Design. Simulate. Build. Validate. Improve.**
 
@@ -12,7 +15,6 @@ I enjoy solving engineering challenges through mechanical design, computational 
   <a href="https://www.linkedin.com/in/anoopsubramanya">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
-
   <a href="mailto:anoopms2001@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
@@ -20,19 +22,37 @@ I enjoy solving engineering challenges through mechanical design, computational 
 
 ---
 
-## My Engineering Projects
+## What I'm Working On
 
-A collection of mechanical design, structural analysis, CFD, reverse engineering, and product development projects.
+- Pursuing advanced SOLIDWORKS certifications in mechanical design, simulation, and manufacturing.
+- Documenting and publishing engineering products and prototypes developed during graduate school and since graduation.
+- Developing independent CAD, CFD, and FEA projects with a focus on practical engineering applications.
+- Working towards a career in high-performance automotive and motorsport engineering.
 
 <p align="center">
-  <em>(Click on any project image or title to explore its complete repository)</em>
+  <a href="#professional-and-academic-projects">Projects</a> ·
+  <a href="#independent-engineering-projects">Independent Projects</a> ·
+  <a href="#certifications--professional-development">Certifications</a> ·
+  <a href="#technical-seminars--research-papers">Seminars & Papers</a> ·
+  <a href="#tools--technical-skills">Technical Skills</a> ·
+  <a href="#connect-with-me">Contact</a>
+</p>
+
+---
+
+## Professional and Academic Projects
+
+Selected industry-sponsored and academic engineering projects covering mechanical design, structural analysis, CFD, and product development.
+
+<p align="center">
+  <em>Click on the linked project images or titles to explore their repositories.</em>
 </p>
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/Moonraker-Spacecraft-Design-Project">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Moonraker-Spacecraft-Design-Project/main/CAD renders/deployed.jpg" width="350" alt="Moonraker Spacecraft Design">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Moonraker-Spacecraft-Design-Project/main/CAD%20renders/deployed.jpg" width="350" alt="Moonraker Spacecraft Design">
       </a>
       <br><br>
       <a href="https://github.com/Anoopms21/Moonraker-Spacecraft-Design-Project">
@@ -50,43 +70,35 @@ A collection of mechanical design, structural analysis, CFD, reverse engineering
       <sub>CATIA V5 · SolidWorks · Structural Analysis · Systems Integration</sub>
     </td>
     <td width="50%" align="center" valign="top">
-  <a href="https://github.com/Anoopms21/Free-Piston-Linear-Generator">
-    <img src="https://img.shields.io/badge/INDUSTRIAL_R%26D-NDA_PROTECTED-8B0000?style=for-the-badge&logo=shield&logoColor=white"
-         alt="Industrial R&D - NDA Protected">
-  </a>
-  <br><br>
-  <a href="https://github.com/Anoopms21/Free-Piston-Linear-Generator">
-    <b>Free-Piston Linear Generator</b>
-  </a>
-  <br><br>
-      
-  <b>Mechanical Design & R&D | Woodward Inc.</b>
-  <br><br>
-  
-  Industrial research and development project focused on prototype troubleshooting, mechanical redesign, structural analysis, and assembly optimization.
-  <br><br>
-  <b>100 cycles/min | 24% estimated assembly time reduction</b>
-  <br><br>
-  <sub>SolidWorks · ANSYS · DFM/DFA · Root Cause Analysis</sub>
-  
-  <br><br>
-  
-  🔒 <b>Confidential R&D Project</b>
-  <br>
-
-  
-  <sub>Protected under a Non-Disclosure Agreement (NDA). Proprietary CAD models, photographs, technical drawings, and detailed design documentation are not publicly disclosed. Only non-confidential, resume-level achievements are presented.</sub>
-  <br><br>
-  <a href="https://github.com/Anoopms21/Free-Piston-Linear-Generator">
-    View Project Overview →
-  </a>
-
-</td>
-
- <tr>
+      <a href="https://github.com/Anoopms21/Free-Piston-Linear-Generator">
+        <img src="https://img.shields.io/badge/INDUSTRIAL_R%26D-NDA_PROTECTED-8B0000?style=for-the-badge&logo=shield&logoColor=white" alt="Industrial R&D - NDA Protected">
+      </a>
+      <br><br>
+      <a href="https://github.com/Anoopms21/Free-Piston-Linear-Generator">
+        <b>Free-Piston Linear Generator</b>
+      </a>
+      <br><br>
+      <b>Mechanical Design & R&D | Woodward Inc.</b>
+      <br><br>
+      Industrial research and development project focused on prototype troubleshooting, mechanical redesign, structural analysis, and assembly optimization.
+      <br><br>
+      <b>100 cycles/min | 24% estimated assembly time reduction</b>
+      <br><br>
+      <sub>SolidWorks · ANSYS · DFM/DFA · Root Cause Analysis</sub>
+      <br><br>
+      🔒 <b>Confidential R&D Project</b>
+      <br><br>
+      <sub>Protected under a Non-Disclosure Agreement (NDA). Proprietary CAD models, photographs, technical drawings, and detailed design documentation are not publicly disclosed. Only non-confidential, resume-level achievements are presented.</sub>
+      <br><br>
+      <a href="https://github.com/Anoopms21/Free-Piston-Linear-Generator">
+        View Project Overview →
+      </a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/CFD-Driven-Design-Validation-and-Optimization-of-Heat-Sinks">
-        <img src="https://raw.githubusercontent.com/Anoopms21/CFD-Driven-Design-Validation-and-Optimization-of-Heat-Sinks/main/All config results.png" width="650" alt="Heat Sink CFD Optimization">
+        <img src="https://raw.githubusercontent.com/Anoopms21/CFD-Driven-Design-Validation-and-Optimization-of-Heat-Sinks/main/All%20config%20results.png" width="350" alt="Heat Sink CFD Optimization">
       </a>
       <br><br>
       <a href="https://github.com/Anoopms21/CFD-Driven-Design-Validation-and-Optimization-of-Heat-Sinks">
@@ -103,7 +115,7 @@ A collection of mechanical design, structural analysis, CFD, reverse engineering
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/Novel-design-of-Laptop-stand-with-modular-cooling-system-">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Novel-design-of-Laptop-stand-with-modular-cooling-system-/main/Laptop Stand.png" width="350" alt="Modular Cooling Laptop Stand">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Novel-design-of-Laptop-stand-with-modular-cooling-system-/main/Laptop%20Stand.png" width="350" alt="Modular Cooling Laptop Stand">
       </a>
       <br><br>
       <a href="https://github.com/Anoopms21/Novel-design-of-Laptop-stand-with-modular-cooling-system-">
@@ -119,11 +131,10 @@ A collection of mechanical design, structural analysis, CFD, reverse engineering
       <sub>CAD · Product Design · Prototyping · Design for Manufacturing</sub>
     </td>
   </tr>
-  
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/Reverse-engineering-of-a-Dyson-bladeless-fan-DP-01-">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Reverse-engineering-of-a-Dyson-bladeless-fan-DP-01-/main/Dyson CAD.png" width="350" alt="Dyson DP-01 Reverse Engineering">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Reverse-engineering-of-a-Dyson-bladeless-fan-DP-01-/main/Dyson%20CAD.png" width="350" alt="Dyson DP-01 Reverse Engineering">
       </a>
       <br><br>
       <a href="https://github.com/Anoopms21/Reverse-engineering-of-a-Dyson-bladeless-fan-DP-01-">
@@ -139,8 +150,32 @@ A collection of mechanical design, structural analysis, CFD, reverse engineering
       <sub>SolidWorks · Reverse Engineering · DFM/DFA · Cost Optimization</sub>
     </td>
     <td width="50%" align="center" valign="top">
+      <img src="hexacopter.png" width="350" alt="Semi-Autonomous Multipurpose Hexacopter">
+      <br><br>
+      <b>Semi-Autonomous Multipurpose Hexacopter</b>
+      <br><br>
+      <b>Undergraduate Engineering Project | Acharya Institute of Technology</b>
+      <br><br>
+      Designed and fabricated a six-rotor UAV for agricultural spraying, aerial imaging, and package delivery, incorporating CAD modeling, structural analysis, and flight controller integration.
+      <br><br>
+      <b>8-minute reported flight time | 2 L tank capacity</b>
+      <br><br>
+      <sub>SolidWorks · ANSYS · Pixhawk · Mission Planner · UAV Prototyping</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Independent Engineering Projects
+
+Engineering products, prototypes, and experimental projects developed independently during graduate school and since graduation.
+
+<table>
+  <tr>
+    <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/Scale-Working-model-of-Windtunel">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Scale-Working-model-of-Windtunel/main/WindTunnel CAD.png" width="425" alt="Formula 1 Wind Tunnel">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Scale-Working-model-of-Windtunel/main/WindTunnel%20CAD.png" width="350" alt="Formula 1 Wind Tunnel">
       </a>
       <br><br>
       <a href="https://github.com/Anoopms21/Scale-Working-model-of-Windtunel">
@@ -151,26 +186,70 @@ A collection of mechanical design, structural analysis, CFD, reverse engineering
       <br><br>
       Developed an open-loop wind tunnel for aerodynamic testing of a 1:10 scale Formula 1 model and CFD correlation.
       <br><br>
-      <b>40–80 m/s testing </b>
+      <b>40–80 m/s testing</b>
       <br><br>
       <sub>OpenFOAM · CFD · Aerodynamics · Experimental Testing</sub>
     </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/Anoopms21/Personal-Projects">
+        <img src="https://img.shields.io/badge/PERSONAL_PROJECTS-DOCUMENTATION_IN_PROGRESS-005386?style=for-the-badge" alt="Personal Engineering Projects">
+      </a>
+      <br><br>
+      <a href="https://github.com/Anoopms21/Personal-Projects">
+        <b>Personal Engineering Projects</b>
+      </a>
+      <br><br>
+      <b>Graduate School & Post-Graduation Projects</b>
+      <br><br>
+      A collection of independently designed and built engineering products, prototypes, and experimental concepts developed during graduate school and since graduation.
+      <br><br>
+      🚧 <b>Documentation in Progress</b>
+      <br><br>
+      <sub>Mechanical Design · 3D Printing · Simulation · Motorsport</sub>
+      <br><br>
+      <a href="https://github.com/Anoopms21/Personal-Projects">
+        Explore Personal Projects →
+      </a>
+    </td>
   </tr>
-
-  
 </table>
 
 ---
 
-## Research & Technical Papers
+## Certifications & Professional Development
 
-Exploring engineering fundamentals, material behavior, and emerging aerospace technologies through technical research and analysis.
+<table>
+  <tr>
+    <td width="35%" align="center" valign="middle">
+      <a href="https://github.com/Anoopms21/Certifications">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Certifications/main/Certifications%20Face%20Photo.png" width="450" alt="Engineering Certifications">
+      </a>
+    </td>
+    <td width="65%" valign="middle">
+      <a href="https://github.com/Anoopms21/Certifications">
+        <b>Technical Certifications & Internship Training</b>
+      </a>
+      <br><br>
+      A collection of professional certifications, technical workshops, and internship training completed throughout my engineering journey.
+      <br><br>
+      <a href="https://github.com/Anoopms21/Certifications">
+        View Certifications →
+      </a>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Technical Seminars & Research Papers
+
+Academic research, technical reports, and engineering seminar presentations.
 
 <table>
   <tr>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/Crack-Propagation-and-Failure-Mechanisms-in-Fiber-Reinforced-Composites">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Crack-Propagation-and-Failure-Mechanisms-in-Fiber-Reinforced-Composites/main/1st Page.png" width="350" alt="Composite Materials Research">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Crack-Propagation-and-Failure-Mechanisms-in-Fiber-Reinforced-Composites/main/1st%20Page.png" width="350" alt="Composite Materials Research">
       </a>
       <br><br>
       <a href="https://github.com/Anoopms21/Crack-Propagation-and-Failure-Mechanisms-in-Fiber-Reinforced-Composites">
@@ -183,7 +262,7 @@ Exploring engineering fundamentals, material behavior, and emerging aerospace te
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/Technical-Seminar">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Technical-Seminar/main/Concept and design.png" width="350" alt="Technical Seminar">
+        <img src="https://raw.githubusercontent.com/Anoopms21/Technical-Seminar/main/Concept%20and%20design.png" width="350" alt="Technical Seminar">
       </a>
       <br><br>
       <a href="https://github.com/Anoopms21/Technical-Seminar">
@@ -199,73 +278,7 @@ Exploring engineering fundamentals, material behavior, and emerging aerospace te
 
 ---
 
-## Certifications & Professional Development
-
-<table>
-  <tr>
-    <td width="35%" align="center">
-      <a href="https://github.com/Anoopms21/Certifications">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Certifications/main/Certifications Face Photo.png" width="450" alt="Engineering Certifications">
-      </a>
-    </td>
-    <td width="65%" valign="middle">
-      <a href="https://github.com/Anoopms21/Certifications">
-        <b>Technical Certifications & Internship Training</b>
-      </a>
-      <br><br>
-      A collection of professional certifications, technical workshops, and internship training completed throughout my engineering journey.
-      <br><br>
-      <b>Current Focus:</b> Advanced SOLIDWORKS certifications in mechanical design, simulation, additive manufacturing, and flow simulation.
-      <br><br>
-      <a href="https://github.com/Anoopms21/Certifications">
-        View Certifications →
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-## Personal Projects
-
-<table>
-  <tr>
-    <td width="35%" align="center">
-      <a href="https://github.com/Anoopms21/Personal-Projects">
-        <img src="https://raw.githubusercontent.com/Anoopms21/Personal-Projects/main/images/personal-projects-thumbnail.png" width="250" alt="Personal Engineering Projects">
-      </a>
-    </td>
-    <td width="65%" valign="middle">
-      <a href="https://github.com/Anoopms21/Personal-Projects">
-        <b>Personal Engineering Projects</b>
-      </a>
-      <br><br>
-      🚧 <b>Coming Soon</b>
-      <br><br>
-      A collection of independently designed and built engineering products, prototypes, and experimental concepts.
-      <br><br>
-      Focus areas include mechanical design, 3D printing, motorsport-inspired engineering, simulation, and practical product development.
-      <br><br>
-      <a href="https://github.com/Anoopms21/Personal-Projects">
-        Explore Personal Projects →
-      </a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🚀 What I'm Working On
-
-- Pursuing advanced professional certifications in mechanical design, simulation, and manufacturing.
-- Publishing engineering projects and products developed over the past few months.
-- Developing CFD, aerodynamic analysis, and FEA simulation projects.
-- Exploring Formula 1-inspired engineering concepts and high-performance vehicle systems.
-- Building practical engineering solutions through design, prototyping, testing, and continuous improvement.
-
----
-
-## Tools I Use
+## Tools & Technical Skills
 
 <p align="center">
   <img src="https://img.shields.io/badge/SolidWorks-CAD-DA291C?style=for-the-badge">
@@ -278,7 +291,7 @@ Exploring engineering fundamentals, material behavior, and emerging aerospace te
 
 | Engineering Domain | Applications |
 |---|---|
-| Mechanical Design | Component Design, Assembly Design, GD&T(ASME Y14.5), DFM/DFA |
+| Mechanical Design | Component Design, Assembly Design, GD&T (ASME Y14.5), DFM/DFA |
 | Structural Analysis | FEA, Structural Sizing, Buckling, Failure Analysis |
 | Fluid Dynamics | CFD, Aerodynamics, Flow Visualization |
 | Thermal Engineering | Heat Transfer, Thermal Management, Design Optimization |
@@ -290,10 +303,28 @@ Exploring engineering fundamentals, material behavior, and emerging aerospace te
 
 I'm always interested in connecting with engineers, researchers, and teams working on challenging mechanical design, aerospace, automotive, and motorsport projects.
 
-- **LinkedIn:** [linkedin.com/in/anoopsubramanya](https://www.linkedin.com/in/anoopsubramanya)
-- **Email:** [anoopms2001@gmail.com](mailto:anoopms2001@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/anoopsubramanya">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="mailto:anoopms2001@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white">
+  </a>
+</p>
+
+<p align="center">
+  <b>LinkedIn:</b>
+  <a href="https://www.linkedin.com/in/anoopsubramanya">linkedin.com/in/anoopsubramanya</a>
+  <br>
+  <b>Email:</b>
+  <a href="mailto:anoopms2001@gmail.com">anoopms2001@gmail.com</a>
+</p>
 
 ---
+
+<p align="center">
+  <a href="#top">Back to Top ↑</a>
+</p>
 
 <p align="center">
   <b>Always learning. Always building. Always engineering better solutions.</b>
