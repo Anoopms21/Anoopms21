@@ -172,7 +172,11 @@ Selected industry-sponsored and academic engineering projects covering mechanica
 ---
 
 ## Independent Engineering Projects
-
+<p align="center">
+  <a href="https://github.com/Anoopms21/Personal-Projects">
+    <img src="https://img.shields.io/badge/Explore-View_Independent_Projetcs_Repository-005386?style=for-the-badge&logo=github&logoColor=white" alt="Explore Personal Projects">
+  </a>
+</p>
 Engineering products, prototypes, and experimental projects developed independently during graduate school and since graduation.
 
 <table>
@@ -196,7 +200,7 @@ Engineering products, prototypes, and experimental projects developed independen
     </td>
     <td width="50%" align="center" valign="top">
       <a href="https://github.com/Anoopms21/Personal-Projects">
-        <img src="https://img.shields.io/badge/PERSONAL_PROJECTS-DOCUMENTATION_IN_PROGRESS-005386?style=for-the-badge" alt="Personal Engineering Projects">
+      <img src="https://img.shields.io/badge/PERSONAL_PROJECTS-DOCUMENTATION_IN_PROGRESS-DA291C?style=for-the-badge" alt="Personal Engineering Projects">
       </a>
       <br><br>
       <a href="https://github.com/Anoopms21/Personal-Projects">
